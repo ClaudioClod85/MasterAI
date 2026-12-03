@@ -1,0 +1,18 @@
+{
+  "name": "masterai",
+  "version": "1.0.0",
+  "description": "Blueprint per creare da zero un gestionale Laravel + Inertia/Vue + MySQL: ambiente Codespaces e Docker, sicurezza con Policy e permessi, gestione utenti e ruoli, test Pest/Vitest/Playwright, agenti Claude (sviluppatore, tester, revisore), Trello e CI.",
+  "author": {
+    "name": "ClaudioClod85",
+    "url": "https://github.com/ClaudioClod85"
+  },
+  "keywords": [
+    "laravel",
+    "inertia",
+    "vue",
+    "mysql",
+    "blueprint",
+    "scaffolding",
+    "agenti"
+  ]
+}

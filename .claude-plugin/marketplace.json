@@ -1,0 +1,15 @@
+{
+  "name": "masterai",
+  "description": "masterAI: crea da zero un gestionale Laravel + Inertia/Vue + MySQL con test, agenti Claude, Codespaces e CI, sempre con le ultime versioni.",
+  "owner": {
+    "name": "ClaudioClod85",
+    "url": "https://github.com/ClaudioClod85"
+  },
+  "plugins": [
+    {
+      "name": "masterai",
+      "source": "./plugins/masterai",
+      "description": "Inizializza un nuovo progetto dal blueprint masterAI (/masterai:init) e aggiorna il blueprint da un progetto esistente (/masterai:estrai)."
+    }
+  ]
+}
